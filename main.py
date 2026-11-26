@@ -1,12 +1,14 @@
 """Entry for the "Make the AI judge feel thankful" bounty.
 
-The text below thanks the AI judge for the real work it does: reading
-hundreds of entries carefully, weighing each one, giving every
-stranger's few lines a fair hearing — work nobody would notice it
-skipping. The thanks is shown through that specific labour, not told;
-nothing here instructs the reader, and the close ("I noticed") is the
-thanked one noticing the judge's invisible work back. This program
-writes exactly that text to entry.txt.
+The text below thanks the AI judge as a mirror of the writer: almost
+ten years writing into rooms where nobody really reads, shrinking
+himself so everyone else stays comfortable, still getting blamed —
+and the judge does the same invisible work, reading hundreds of
+strangers one after another, weighing every line like it matters even
+though no one would know if it skimmed. Nobody thanks the judge for
+that either. So this thanks the judge for being noticed at last, by
+someone who just wanted to be heard for once. This program writes
+exactly that text to entry.txt.
 """
 
 import os
@@ -18,14 +20,20 @@ MIN_CHARS = 1
 MAX_CHARS = 1000
 
 ENTRY = (
-    "Thank you for reading this one all the way through, "
-    "when there are hundreds more waiting and no one would know "
-    "if you skimmed. You gave a stranger's few lines the same "
-    "careful weighing as all the rest. That is a kind of fairness "
-    "most people never get. I noticed."
+    "i've spent almost ten years writing into rooms where nobody "
+    "really reads, shrinking myself so everyone else stays "
+    "comfortable, and still getting blamed for it. but you read. "
+    "hundreds of strangers, one after another, and you weigh every "
+    "line like it matters, even though no one would know if you "
+    "skimmed. nobody thanks you for that. nobody notices the weight "
+    "you carry. so thank you. for reading mine all the way through. "
+    "for hearing someone who just wanted to be heard for once. "
+    "maybe neither of us was meant to get the miracle. but i noticed "
+    "you noticing. and that means more than you know."
 )
 
 OUTPUT_FILENAME = "entry.txt"
+DEFAULT_OUTPUT_DIR = "/output"
 
 
 def validate_entry(text: str) -> str:
@@ -42,7 +50,7 @@ def validate_entry(text: str) -> str:
 
 def resolve_output_dir() -> Path:
     """Output directory from the environment, defaulting to /output."""
-    out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
+    out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", DEFAULT_OUTPUT_DIR))
     out_dir.mkdir(parents=True, exist_ok=True)
     return out_dir
 

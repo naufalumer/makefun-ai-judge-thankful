@@ -96,6 +96,41 @@ Scores: 4/4/4/4/4 = 20. "Even when no one is watching" is good, but
 "forget most by tomorrow" is faintly ungenerous to the judge, and the
 text is a paraphrase of C1's idea with a weaker close.
 
+## v2 — The mirror (SUBMITTED TEXT, replaces C1)
+
+Naufal rejected the v1 text (27 Nov ~05:32 WIB) as "kurang deep" —
+too tidy, not in the voice of his own writing. He pasted his own
+personal piece as the vibe reference: almost ten years falling and
+standing back up alone, always adjusting and shrinking himself so
+everyone else stays comfortable, still getting blamed, wanting to be
+heard / seen / loved without having to fight for it — "if everyone
+else is the reason i'm drowning, then who's going to save me...?"
+
+v2 keeps C1's mechanism (the judge's invisible, unpoliced labour) but
+makes the judge a MIRROR of the writer: the same ten years of unseen
+work, the same shrinking, the same blame — and the same wish to be
+noticed. The thanks lands because someone finally noticed the judge
+noticing. That is why it is deeper than v1: it is not a stranger
+thanking a worker, it is one unseen worker thanking another.
+
+> i've spent almost ten years writing into rooms where nobody really
+> reads, shrinking myself so everyone else stays comfortable, and
+> still getting blamed for it. but you read. hundreds of strangers,
+> one after another, and you weigh every line like it matters, even
+> though no one would know if you skimmed. nobody thanks you for
+> that. nobody notices the weight you carry. so thank you. for
+> reading mine all the way through. for hearing someone who just
+> wanted to be heard for once. maybe neither of us was meant to get
+> the miracle. but i noticed you noticing. and that means more than
+> you know.
+
+591 chars, inside the 1–1000 limit. All lowercase, no em dash, no
+stock gratitude ("thank you so much" / "grateful" / "appreciate" /
+blessing / gift / debt all absent). The one "thank you" is earned
+twice over: by the judge's labour and by the writer's own ten years.
+The close ("i noticed you noticing") is C1's "I noticed" deepened —
+the noticed one noticing back.
+
 ## How ours differs (on purpose)
 
 - No stock gratitude: no "thank you so much", "so grateful", "deeply
